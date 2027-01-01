@@ -16,6 +16,25 @@ correct against the installed version.
 
 ---
 
+## Installation and Python compatibility
+
+Row2Vec requires **Python 3.11 or newer**. For PCA, t-SNE and UMAP:
+
+```bash
+python -m pip install row2vec
+```
+
+Neural modes (`unsupervised`, `target` and `contrastive`) also need TensorFlow.
+On Python 3.11–3.13, install the optional extra:
+
+```bash
+python -m pip install "row2vec[neural]"
+```
+
+The project's dependency metadata excludes TensorFlow on Python 3.14 and newer,
+so installing that extra there does not enable neural modes. Use Python
+3.11–3.13 for neural work; the default installation does not include TensorFlow.
+
 ## Core concepts
 
 ### One call for every method

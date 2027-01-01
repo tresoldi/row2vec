@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Documentation
+
+- Correct the homepage and contributor guide to require Python 3.11 or newer,
+  matching package metadata. Explain the core/neural installation choices and
+  the neural extra's Python-version limit in the user guide and README.
+
 ### Changed
 
 - **Python 3.11 or newer is required** (was 3.10). `pandas-stubs`, a dev

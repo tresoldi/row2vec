@@ -33,6 +33,9 @@ itself behind one consistent interface.
 
 ## Install
 
+Requires Python 3.11 or newer. Use Python 3.11–3.13 for the neural extra; the
+project excludes TensorFlow on Python 3.14 and newer.
+
 ```bash
 pip install row2vec            # PCA, t-SNE, UMAP
 pip install "row2vec[neural]"  # adds the autoencoder, target and contrastive modes (TensorFlow)
