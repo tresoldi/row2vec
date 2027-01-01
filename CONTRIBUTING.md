@@ -5,7 +5,7 @@ up a development environment and the checks your changes are expected to pass.
 
 ## Development setup
 
-Row2Vec requires Python 3.10 or newer.
+Row2Vec requires Python 3.11 or newer.
 
 ```bash
 # Clone your fork and enter the directory

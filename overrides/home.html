@@ -103,7 +103,7 @@
     <p class="dek">Low-dimensional vector embeddings for tabular data — neural
       and classical methods behind one interface.</p>
     <div class="meta">
-      MIT<span class="sep">·</span>Python 3.10–3.12<span class="sep">·</span><a href="https://github.com/tresoldi/row2vec">GitHub</a><span class="sep">·</span><a href="https://pypi.org/project/row2vec/">PyPI</a><span class="sep">·</span><a href="{{ base_url }}/USER_GUIDE/">Documentation</a>
+      MIT<span class="sep">·</span>Python 3.11+<span class="sep">·</span><a href="https://github.com/tresoldi/row2vec">GitHub</a><span class="sep">·</span><a href="https://pypi.org/project/row2vec/">PyPI</a><span class="sep">·</span><a href="{{ base_url }}/USER_GUIDE/">Documentation</a>
     </div>
   </header>
 
@@ -122,6 +122,10 @@
     <section>
       <h2>Installation</h2>
       <pre class="install">pip install row2vec</pre>
+      <p>Python 3.11 or newer is required. The default install provides PCA,
+        t-SNE and UMAP without TensorFlow. For neural modes, install
+        <code>row2vec[neural]</code> on Python 3.11–3.13; this project excludes
+        TensorFlow from that extra on Python 3.14 and newer.</p>
     </section>
 
     <section>
